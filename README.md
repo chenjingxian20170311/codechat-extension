@@ -429,3 +429,4 @@ zip -r ../codechat-<version>.zip . -x "*.zip" "*.bak*" "_bak*" "*.txt"
 - 安全漏洞请勿公开提 Issue，见 [SECURITY.md](SECURITY.md)
 - 许可证：[AGPL-3.0](LICENSE)（如需最大化采用率可改 MIT）
 - 本项目为第三方非官方作品；**如你认为使用 CodeChat 存在风险、体验不佳或担心账号安全，请立即停止使用并彻底删除本扩展；没有人强迫你使用。**
+- 原作者存储库:https://github.com/qnczzmn/codechat-extension,请多多支持。
